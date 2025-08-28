@@ -1,0 +1,32 @@
+# Wedding Website - Git Ignore
+
+# Temporary files
+.DS_Store
+Thumbs.db
+
+# Development files
+*.log
+*.tmp
+
+# Local environment files
+.env
+.env.local
+
+# Large image files (optional - uncomment if images are very large)
+# images/*.jpg
+# images/*.png
+# images/*.jpeg
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (if you add any build tools later)
+node_modules/
+npm-debug.log*
+
+# Backup files
+*.bak
+*.backup
