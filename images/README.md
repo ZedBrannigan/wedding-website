@@ -1,18 +1,18 @@
-# Wedding Website Images
+# Wedding Website Images - Helen & Tobi in Kallmünz
 
-This directory contains the images for your wedding website. Replace these placeholder names with your actual wedding photos:
+This directory contains the images for your wedding website in Kallmünz. Replace these placeholder names with your actual wedding photos:
 
 ## Required Images:
 
 ### Slideshow Images:
-- `couple-1.jpg` - Main photo of you as a couple (recommended: 1920x1080px or higher)
-- `venue-1.jpg` - Beautiful shot of your wedding venue
-- `venue-2.jpg` - Another venue photo or celebration scene
+- `couple-1.jpg` - Main photo of Helen & Tobi as a couple (recommended: 1920x1080px or higher)
+- `venue-1.jpg` - Beautiful shot of your wedding venue in Kallmünz
+- `venue-2.jpg` - Another venue photo or the historic Burg Kallmünz
 
 ### Hotel Images:
-- `hotel-1.jpg` - Photo of Hotel Romantic
-- `hotel-2.jpg` - Photo of Village Inn  
-- `hotel-3.jpg` - Photo of Garden Hotel
+- `hotel-1.jpg` - Photo of Pension im Malerwinkel
+- `hotel-2.jpg` - Photo of Gasthof zum Goldenen Löwen
+- `hotel-3.jpg` - Photo of Zum Weißen Rössl
 
 ## Image Recommendations:
 
@@ -35,6 +35,8 @@ The website is configured with beautiful fallback images from Unsplash, so even 
 ## Tips:
 
 - Use landscape orientation for slideshow images
-- Choose photos that represent the joy and beauty of your wedding
+- Choose photos that represent the joy and beauty of your wedding in Kallmünz
+- Include photos of the historic town and the Burg Kallmünz if possible
 - Make sure hotel photos accurately represent each accommodation
 - Consider the lighting and mood - romantic, warm lighting works best
+- Kallmünz's picturesque setting offers many beautiful photo opportunities!
